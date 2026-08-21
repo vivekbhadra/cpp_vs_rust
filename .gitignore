@@ -1,0 +1,7 @@
+# Compiled C++ executables
+/cpp/cpp_bounds
+/cpp/cpp_bounds_asan
+
+# Compiled Rust executables
+/rust/rust_bounds
+/rust/safe_array_access
